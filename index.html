@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="FoodFusion - Chef-crafted meals made with fresh ingredients and delivered straight to your door.">
+    <title>FoodFusion - Fresh, Healthy & Sustainable</title>
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="plates-nav" role="navigation" aria-label="Main navigation">
+        <div class="plates-nav-container">
+            <a href="index.html" class="plates-logo" aria-label="FoodFusion Home">
+                <span class="plates-logo-icon">FOOD FUSION</span>
+            </a>
+            <div class="plates-nav-links">
+                <a href="index.html" class="active">HOME</a>
+                <a href="Html/recipes.html">RECIPE</a>
+                <a href="Html/community.html">COMMUNITY</a>
+                <a href="Html/about.html">ABOUT US</a>
+                <a href="Html/resources.html">CULINARY</a>
+                <a href="Html/educational.html">EDUCATIONAL</a>
+                <a href="Html/contact.html">CONTACT US</a>
+            </div>
+            <div class="plates-nav-right">
+                <a href="Html/login.html" class="plates-login-btn">Log In</a>
+                <a href="Html/register.html" class="plates-join-btn">Join Us</a>
+            </div>
+            <button class="plates-hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SLIDESHOW SECTION ===== -->
+    <section class="hero-slideshow" id="hero">
+        <div class="hero-slides">
+            <div class="hero-slide active"
+                style="background-image: url('./asset/photos/hero1.jpg'); width: 100%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+                <div class="hero-slide-content">
+                    <div class="hero-badge">Eco Friendly</div>
+                    <h1>Find Fresh, Healthy<br>Meals Easily</h1>
+                    <p>Chef-crafted, sustainable meals made with the freshest ingredients, delivered straight to your
+                        door.</p>
+                    <a href="Html/recipes.html" class="hero-btn">Explore Menu</a>
+                </div>
+            </div>
+            <div class="hero-slide"
+                style="background-image: url('./asset/photos/organic.jpg'); width: 100%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+                <div class="hero-slide-content">
+                    <div class="hero-badge">Organic</div>
+                    <h1>Cook With Nature's<br>Best Ingredients</h1>
+                    <p>From farm to fork — discover recipes that celebrate organic, locally-sourced produce.</p>
+                    <a href="Html/recipes.html" class="hero-btn">View Recipes</a>
+                </div>
+            </div>
+            <div class="hero-slide"
+                style="background-image: url('./asset/photos/substain.jpg'); width: 100%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+                <div class="hero-slide-content">
+                    <div class="hero-badge">Sustainable</div>
+                    <h1>Join Our Community<br>of Food Lovers</h1>
+                    <p>Share recipes, cooking tips, and culinary experiences with the FoodFusion community.</p>
+                    <a href="Html/community.html" class="hero-btn">Join Now</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slideshow Navigation -->
+        <div class="hero-dots">
+            <span class="hero-dot active" data-slide="0"></span>
+            <span class="hero-dot" data-slide="1"></span>
+            <span class="hero-dot" data-slide="2"></span>
+        </div>
+    </section>
+
+    <!-- ===== WELCOME SECTION ===== -->
+    <section class="welcome-section" id="welcome">
+        <div class="welcome-container">
+            <div class="welcome-images">
+                <div class="welcome-img-wrapper">
+                    <div class="welcome-badge">Fresh Meals</div>
+                    <div class="welcome-food-img"
+                        style="background-image: url('./asset/photos/freshmeal.jpg'); width: 100%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+
+                    </div>
+                    <div class="welcome-food-img small-img"
+                        style="background-image: url('./asset/photos/meals.jpg'); width: 50%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+
+                    </div>
+                </div>
+            </div>
+            <div class="welcome-text">
+                <h2>Welcome to FoodFusion?</h2>
+                <p>Discover a world of flavour with our curated selection of chef-crafted meals.
+                    From fresh salads to hearty main courses, we bring the finest ingredients
+                    straight from the kitchen to your table. Every dish tells a story of passion,
+                    quality, and sustainability.</p>
+                <div class="welcome-actions">
+                    <a href="Html/recipes.html" class="welcome-btn">Explore</a>
+                    <a href="Html/about.html" class="welcome-link">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== RECIPE CARDS SECTION ===== -->
+    <section class="recipe-cards-section" id="recipes">
+        <div class="recipe-cards-container">
+            <h2 class="recipe-cards-title">10 Healthy Meal Ideas</h2>
+            <p class="recipe-cards-subtitle">Discover our most popular recipes loved by the community</p>
+            <div class="recipe-cards-grid">
+                <div class="recipe-feature-card">
+                    <div class="recipe-feature-img"
+                        style="background-image: url('./asset/photos/freshslad.jpg'); width: 100%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    </div>
+                    <h3>Fresh & Healthy Salads</h3>
+                    <p>Enjoy vibrant, nutrient-packed salads made with locally-sourced greens and organic vegetables.
+                    </p>
+                    <a href="Html/recipes.html" class="recipe-feature-btn">Explore Recipes</a>
+                </div>
+                <div class="recipe-feature-card">
+                    <div class="recipe-feature-img"
+                        style="background-image: url('./asset/photos/main.jpg'); width: 100%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    </div>
+                    <h3>Sustainable Main Courses</h3>
+                    <p>Hearty, chef-crafted main courses that celebrate sustainable ingredients and bold flavours.</p>
+                    <a href="Html/recipes.html" class="recipe-feature-btn">View Dishes</a>
+                </div>
+                <div class="recipe-feature-card">
+                    <div class="recipe-feature-img"
+                        style="background-image: url('./asset/photos/dessert.jpg'); width: 100%;  background-size: cover; background-position: center; background-repeat: no-repeat;">
+                    </div>
+                    <h3>Comfortable Desserts</h3>
+                    <p>Indulge in guilt-free desserts crafted with natural sweeteners and wholesome ingredients.</p>
+                    <a href="Html/recipes.html" class="recipe-feature-btn">See Desserts</a>
+                </div>
+            </div>
+            <!-- Carousel Dots -->
+            <div class="recipe-cards-dots">
+                <span class="rc-dot active"></span>
+                <span class="rc-dot"></span>
+                <span class="rc-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT & CONTACT (One Row) ===== -->
+    <section class="about-contact-section">
+        <div class="about-contact-container">
+            <div class="about-contact-card about-card">
+                <div class="ac-icon">
+                    <img src="./asset/photos/aboutus.jfif" alt="">
+                </div>
+                <h3>About Us</h3>
+                <p>FoodFusion was created from a simple idea: to make healthy, sustainable food accessible to everyone.
+                    We bring fresh ingredients and balanced nutrition straight to your table.</p>
+                <a href="Html/about.html" class="ac-btn">Discover More →</a>
+            </div>
+            <div class="about-contact-card contact-card">
+                <div class="ac-icon">
+                    <img src="./asset/photos/contact.jpg" alt="">
+                </div>
+                <h3>Contact Us</h3>
+                <p>Have questions or feedback? We'd love to hear from you. Reach out to us and our team will get back to
+                    you as soon as possible.</p>
+                <a href="Html/contact.html" class="ac-btn">Get In Touch →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="plates-footer" role="contentinfo">
+        <div class="plates-footer-container">
+            <div class="plates-footer-grid">
+                <div class="plates-footer-brand">
+                    <span class="footer-logo">FOOD FUSION</span>
+                    <p>Fresh, sustainable meals delivered to your door. Made with love and the finest eco-friendly
+                        ingredients.</p>
+                    <div class="plates-social-links">
+                        <a href="https://facebook.com" class="social-link" aria-label="Facebook" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-square-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="plates-footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="Html/about.html">About Us</a></li>
+                        <li><a href="Html/community.html">Community</a></li>
+                        <li><a href="Html/recipes.html">Recipes</a></li>
+                        <li><a href="Html/educational.html">Educational</a></li>
+                        <li><a href="Html/resources.html">Culinary</a></li>
+                        <li><a href="Html/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="plates-footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <ul>
+                            <li><i class="fa-solid fa-house"></i> 123 Banyadala Street, Tamwe, Yangon </li>
+                            <li><i class="fa-solid fa-phone"></i> +95 9 123 456 789</li>
+                            <li><i class="fa-solid fa-envelope"></i> foodfusion@gmail.com</li>
+                        </ul>
+                    </ul>
+                </div>
+            </div>
+            <div class="plates-footer-bottom">
+                <p>&copy; 2026 FOOD FUSION. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="Html/terms-of-service.html">Terms of Service</a>
+                    <a href="Html/privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JOIN US MODAL ===== -->
+    <div class="join-modal-overlay" id="joinModal">
+        <div class="join-modal-content">
+            <button class="join-modal-close" id="joinModalClose">&times;</button>
+            <div class="plates-auth-container">
+                <h2>Join FoodFusion</h2>
+                <p class="subtitle">Create your account and start your culinary journey!</p>
+                <div class="error-message" id="joinError" role="alert"></div>
+                <div class="success-message" id="joinSuccess" role="status"></div>
+                <form id="joinForm" novalidate>
+                    <div class="plates-form-group">
+                        <label for="joinFirstName">First Name</label>
+                        <input type="text" id="joinFirstName" placeholder="Enter your first name" required
+                            autocomplete="given-name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinLastName">Last Name</label>
+                        <input type="text" id="joinLastName" placeholder="Enter your last name" required
+                            autocomplete="family-name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinEmail">Email Address</label>
+                        <input type="email" id="joinEmail" placeholder="Enter your email" required autocomplete="email">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinPassword">Password</label>
+                        <input type="password" id="joinPassword" placeholder="Create a password (min. 6 characters)"
+                            required autocomplete="new-password">
+                        <div class="password-strength" style="margin-top:8px;">
+                            <div class="password-strength-bar"></div>
+                        </div>
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinConfirmPassword">Confirm Password</label>
+                        <input type="password" id="joinConfirmPassword" placeholder="Confirm your password" required
+                            autocomplete="new-password">
+                    </div>
+                    <button type="submit" class="plates-submit-btn">Create Account</button>
+                </form>
+                <div class="auth-divider">or</div>
+                <p class="auth-footer">Already have an account? <a href="Html/login.html">Log In</a></p>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ===== COOKIE CONSENT BANNER ===== -->
+    <div class="cookie-consent" id="cookieConsent">
+        <p>We use cookies to enhance your browsing experience and analyze site traffic. By clicking "Accept", you
+            consent to our use of cookies. <a href="Html/about.html">Learn More</a></p>
+        <div class="cookie-buttons">
+            <button class="btn btn-primary" id="acceptCookies">Accept</button>
+            <button class="btn btn-outline" id="rejectCookies">Reject</button>
+        </div>
+    </div>
+
+    <script src="Javascript/main.js"></script>
+    <script src="Javascript/auth.js"></script>
+    <script>
+        // ===== HERO SLIDESHOW =====
+        (function () {
+            const slides = document.querySelectorAll('.hero-slide');
+            const dots = document.querySelectorAll('.hero-dot');
+            let current = 0;
+            let interval;
+
+            function goToSlide(n) {
+                slides[current].classList.remove('active');
+                dots[current].classList.remove('active');
+                current = (n + slides.length) % slides.length;
+                slides[current].classList.add('active');
+                dots[current].classList.add('active');
+            }
+
+            function startAuto() {
+                interval = setInterval(() => goToSlide(current + 1), 5000);
+            }
+
+            function stopAuto() {
+                clearInterval(interval);
+            }
+
+            dots.forEach(dot => {
+                dot.addEventListener('click', () => {
+                    stopAuto();
+                    goToSlide(parseInt(dot.dataset.slide));
+                    startAuto();
+                });
+            });
+
+            startAuto();
+        })();
+    </script>
+</body>
+
+</html>

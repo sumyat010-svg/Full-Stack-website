@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Join FoodFusion's Community Cookbook - share your favorite recipes, cooking tips, and culinary experiences.">
+    <title>Community Cookbook - FoodFusion</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="plates-nav" role="navigation" aria-label="Main navigation">
+        <div class="plates-nav-container">
+            <a href="../index.html" class="plates-logo" aria-label="FoodFusion Home">
+                <span class="plates-logo-icon">FOOD FUSION</span>
+            </a>
+            <div class="plates-nav-links">
+                <a href="../index.html">HOME</a>
+                <a href="recipes.html">RECIPE</a>
+                <a href="community.html" class="active">COMMUNITY</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="resources.html">CULINARY</a>
+                <a href="educational.html">EDUCATIONAL</a>
+                <a href="contact.html">CONTACT US</a>
+            </div>
+            <div class="plates-nav-right">
+                <a href="login.html" class="plates-login-btn">Log In</a>
+                <a href="register.html" class="plates-join-btn">Join Us</a>
+            </div>
+            <button class="plates-hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== COMMUNITY HEADER ===== -->
+    <section class="plates-page-header">
+        <div class="plates-page-header-content">
+            <h1>Community Cookbook</h1>
+            <p>A collaborative space where members share their favourite recipes, cooking tips, and culinary experiences
+                with the FoodFusion community.</p>
+        </div>
+        <div class="plates-checkered-border"></div>
+    </section>
+
+    <!-- ===== SHARE RECIPE FORM ===== -->
+    <section class="plates-community-section">
+        <div class="plates-community-container">
+            <div class="plates-community-header">
+                <h2>SHARE YOUR RECIPE</h2>
+                <p>Contributing to our community cookbook is easy! Fill out the form below to share your culinary
+                    creation with the world.</p>
+            </div>
+            <div class="plates-contact-form-container" style="max-width:700px; margin:0 auto 60px;">
+                <form id="shareForm" novalidate enctype="multipart/form-data">
+                    <div class="plates-form-group">
+                        <label for="shareName">Your Name *</label>
+                        <input type="text" id="shareName" required placeholder="Enter your name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="shareRecipeName">Recipe Name *</label>
+                        <input type="text" id="shareRecipeName" required placeholder="What's your recipe called?">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="shareCategory">Category *</label>
+                        <select id="shareCategory" required>
+                            <option value="">Select a category</option>
+                            <option value="Appetizer">Appetizer</option>
+                            <option value="Main Course">Main Course</option>
+                            <option value="Dessert">Dessert</option>
+                            <option value="Soup">Soup</option>
+                            <option value="Salad">Salad</option>
+                            <option value="Beverage">Beverage</option>
+                            <option value="Snack">Snack</option>
+                            <option value="Breakfast">Breakfast</option>
+                        </select>
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="shareIngredients">Ingredients *</label>
+                        <textarea id="shareIngredients" required
+                            placeholder="List all ingredients (e.g., 2 cups flour, 1 tsp salt, 3 eggs...)"></textarea>
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="shareInstructions">Instructions *</label>
+                        <textarea id="shareInstructions" required placeholder="Step-by-step cooking instructions..."
+                            style="min-height:150px;"></textarea>
+                    </div>
+                    <button type="submit" class="plates-submit-btn">Share Recipe with Community</button>
+                </form>
+            </div>
+
+            <!-- ===== COMMUNITY POSTS ===== -->
+            <div class="plates-community-header">
+                <h2>COMMUNITY RECIPES</h2>
+                <p>Browse through recipes shared by our passionate community members.</p>
+            </div>
+
+            <div class="plates-community-filter-bar">
+                <input type="text" id="communitySearch" class="plates-community-search"
+                    placeholder="🔍  Search recipes by name, ingredient, or category...">
+                <select id="communityFilter" class="plates-community-filter-select">
+                    <option value="all">All Categories</option>
+                    <option value="Main Course">Main Course</option>
+                    <option value="Dessert">Dessert</option>
+                    <option value="Appetizer">Appetizer</option>
+                    <option value="Soup">Soup</option>
+                    <option value="Salad">Salad</option>
+                    <option value="Beverage">Beverage</option>
+                    <option value="Breakfast">Breakfast</option>
+                    <option value="Snack">Snack</option>
+                </select>
+            </div>
+
+            <div id="communityPosts">
+                <p style="text-align:center;padding:40px;color:#888;">Loading community recipes...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COOKING TIPS ===== -->
+    <section class="plates-cooking-tips-section">
+        <div class="plates-cooking-tips-container">
+            <div class="plates-community-header">
+                <h2>COOKING TIPS FROM THE COMMUNITY</h2>
+                <p>Handy advice shared by our community members to make your kitchen life easier.</p>
+            </div>
+            <div class="plates-tips-grid">
+                <div class="plates-tip-card">
+                    <div class="plates-tip-icon">
+                        <img src="../asset/photos/knife.jpg" alt="">
+                    </div>
+                    <h3>Sharp Knives Are Safer</h3>
+                    <p>A sharp knife requires less force, giving you more control and reducing the chance of slipping.
+                        Invest in a good knife sharpener and hone your blade before every cooking session.</p>
+                    <span class="plates-tip-author">— Suu Khin</span>
+                </div>
+                <div class="plates-tip-card">
+                    <div class="plates-tip-icon">
+                        <img src="../asset/photos/salt.jpg" alt="">
+                    </div>
+                    <h3>Season As You Go</h3>
+                    <p>Don't save all the seasoning for the end. Add small amounts of salt and flavour at each stage of
+                        cooking to build deep, layered flavour throughout your dish.</p>
+                    <span class="plates-tip-author">— Chan Chan</span>
+                </div>
+                <div class="plates-tip-card">
+                    <div class="plates-tip-icon">
+                        <img src="../asset/photos/thermo.jpg" alt="">
+                    </div>
+                    <h3>Use a Meat Thermometer</h3>
+                    <p>Forget guessing — an instant-read thermometer takes the mystery out of cooking meat. Chicken
+                        should reach 165°F, beef 135°F for medium-rare, and pork 145°F.</p>
+                    <span class="plates-tip-author">— Dr. Myat Myat Hlaing</span>
+                </div>
+                <div class="plates-tip-card">
+                    <div class="plates-tip-icon">
+                        <img src="../asset/photos/rice.jpg" alt="">
+                    </div>
+                    <h3>Rinse Your Rice</h3>
+                    <p>Rinsing rice under cold water until it runs clear removes excess starch and prevents sticky,
+                        clumpy
+                        results. This simple step makes a world of difference in texture.</p>
+                    <span class="plates-tip-author">— Takeo Nakamura</span>
+                </div>
+                <div class="plates-tip-card">
+                    <div class="plates-tip-icon">
+                        <img src="../asset/photos/pot.jpg" alt="">
+                    </div>
+                    <h3>Preheat Your Pan</h3>
+                    <p>A properly preheated pan prevents food from sticking and ensures an even sear. Heat your pan for
+                        2-3 minutes on medium-high before adding oil or butter.</p>
+                    <span class="plates-tip-author">— Elena Martinez</span>
+                </div>
+                <div class="plates-tip-card">
+                    <div class="plates-tip-icon">
+                        <img src="../asset/photos/herb.jpg" alt="">
+                    </div>
+                    <h3>Fresh Herbs at the End</h3>
+                    <p>Delicate herbs like basil, cilantro, and parsley lose their flavour when overcooked. Stir them in
+                        right before serving or use as a garnish for maximum freshness.</p>
+                    <span class="plates-tip-author">— Léa Dupont</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CULINARY EXPERIENCES ===== -->
+    <section class="plates-experiences-section">
+        <div class="plates-experiences-container">
+            <div class="plates-community-header">
+                <h2>CULINARY EXPERIENCES</h2>
+                <p>Stories and memories from our community members' cooking journeys around the world.</p>
+            </div>
+            <div class="plates-experiences-grid">
+                <div class="plates-experience-card">
+                    <div class="plates-experience-image">
+                        <img src="../asset/photos/streetfood.jpg" alt="Traditional Myanmar cooking"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=plates-experience-placeholder>🇲🇲</div>'">
+                    </div>
+                    <div class="plates-experience-content">
+                        <h3>A Taste of Home: Myanmar Street Food</h3>
+                        <p>Myanmar's street food scene is a feast for the senses. From steaming bowls of mohinga at dawn
+                            to crispy samosas at sunset, every corner offers something special. The key is using fresh
+                            ingredients and bold spices — ingredients that tell the story of generations of Myanmar
+                            cooking traditions.</p>
+                        <div class="plates-experience-meta">
+                            <span class="plates-experience-author">Aung Kyaw</span>
+                            <span class="plates-experience-date">June 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="plates-experience-card">
+                    <div class="plates-experience-image">
+                        <img src="../asset/photos/learning.jpg" alt="Italian pasta making"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=plates-experience-placeholder>🇮🇹</div>'">
+                    </div>
+                    <div class="plates-experience-content">
+                        <h3>Learning to Make Pasta in Bologna</h3>
+                        <p>There's nothing quite like making fresh pasta from scratch with a nonna in Bologna. The
+                            simplicity of flour, eggs, and time produces something extraordinary. The secret? Patience,
+                            a well-floured surface, and the willingness to embrace imperfection.</p>
+                        <div class="plates-experience-meta">
+                            <span class="plates-experience-author">Elena Martinez</span>
+                            <span class="plates-experience-date">May 2026</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="plates-experience-card">
+                    <div class="plates-experience-image">
+                        <img src="../asset/photos/art.jpg" alt="Japanese sushi preparation"
+                            onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=plates-experience-placeholder>🇯🇵</div>'">
+                    </div>
+                    <div class="plates-experience-content">
+                        <h3>The Art of Sushi: A Tokyo Journey</h3>
+                        <p>Visiting a tiny sushi counter in Tokyo's Tsukiji market changed everything I knew about fish.
+                            Watching a master chef work with such precision and reverence for ingredients taught me that
+                            great cooking is as much about respect as it is about technique.</p>
+                        <div class="plates-experience-meta">
+                            <span class="plates-experience-author">Takeo Nakamura</span>
+                            <span class="plates-experience-date">April 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="plates-footer" role="contentinfo">
+        <div class="plates-footer-container">
+            <div class="plates-footer-grid">
+                <div class="plates-footer-brand">
+                    <span class="footer-logo">FOOD FUSION</span>
+                    <p>Fresh, sustainable meals delivered to your door. Made with love and the finest eco-friendly
+                        ingredients.</p>
+                    <div class="plates-social-links">
+                        <a href="https://facebook.com" class="social-link" aria-label="Facebook" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-square-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="plates-footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="educational.html">Educational</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="plates-footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-house"></i> 123 Banyadala Street, Tamwe, Yangon </li>
+                        <li><i class="fa-solid fa-phone"></i> +95 9 123 456 789</li>
+                        <li><i class="fa-solid fa-envelope"></i> foodfusion@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="plates-footer-bottom">
+                <p>&copy; 2026 FOOD FUSION. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="terms-of-service.html">Terms of Service</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JOIN US MODAL ===== -->
+    <div class="join-modal-overlay" id="joinModal">
+        <div class="join-modal-content">
+            <button class="join-modal-close" id="joinModalClose">&times;</button>
+            <div class="plates-auth-container">
+                <h2>Join FoodFusion</h2>
+                <p class="subtitle">Create your account and start your culinary journey!</p>
+                <div class="error-message" id="joinError" role="alert"></div>
+                <div class="success-message" id="joinSuccess" role="status"></div>
+                <form id="joinForm">
+                    <div class="plates-form-group">
+                        <label for="joinFirstName">First Name</label>
+                        <input type="text" id="joinFirstName" placeholder="Enter your first name" required
+                            autocomplete="given-name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinLastName">Last Name</label>
+                        <input type="text" id="joinLastName" placeholder="Enter your last name" required
+                            autocomplete="family-name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinEmail">Email Address</label>
+                        <input type="email" id="joinEmail" placeholder="Enter your email" required autocomplete="email">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinPassword">Password</label>
+                        <input type="password" id="joinPassword" placeholder="Create a password (min. 6 characters)"
+                            required autocomplete="new-password">
+                        <div class="password-strength" style="margin-top:8px;">
+                            <div class="password-strength-bar"></div>
+                        </div>
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinConfirmPassword">Confirm Password</label>
+                        <input type="password" id="joinConfirmPassword" placeholder="Confirm your password" required
+                            autocomplete="new-password">
+                    </div>
+                    <button type="submit" class="plates-submit-btn">Create Account</button>
+                </form>
+                <div class="auth-divider">or</div>
+                <p class="auth-footer">Already have an account? <a href="login.html">Log In</a></p>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="../Javascript/main.js"></script>
+    <script>
+        // ===== COMMUNITY PAGE DYNAMIC DATA =====
+        (function () {
+            const communityApiUrl = '../api/community.php';
+            const postsContainer = document.getElementById('communityPosts');
+            const searchInput = document.getElementById('communitySearch');
+            const filterSelect = document.getElementById('communityFilter');
+            const shareForm = document.getElementById('shareForm');
+
+            function getInitials(name) {
+                if (!name) return '??';
+                return name.split(' ').map(w => w[0]).join('').toUpperCase().substring(0, 2);
+            }
+
+            function formatDate(dateStr) {
+                const d = new Date(dateStr);
+                return d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+            }
+
+            function escapeHtml(text) {
+                if (!text) return '';
+                const div = document.createElement('div');
+                div.textContent = text;
+                return div.innerHTML;
+            }
+
+            function renderPosts(posts) {
+                if (!posts || posts.length === 0) {
+                    postsContainer.innerHTML = '<p style="text-align:center;padding:40px;color:#888;">No community recipes found. Be the first to share!</p>';
+                    return;
+                }
+
+                const recipeAssetBase = '../asset/recipes/';
+
+                postsContainer.innerHTML = posts.map(post => {
+                    const author = post.author_name || 'Anonymous';
+                    const initials = getInitials(author);
+                    const date = formatDate(post.post_date);
+                    const category = (post.tags && post.tags[0]) || 'General';
+                    const tagsHtml = (post.tags || []).map(t => '<span class="plates-post-tag">' + t + '</span>').join('');
+                    const likes = parseInt(post.like_count) || 0;
+                    const commentCount = parseInt(post.comment_count) || 0;
+                    const imageUrl = post.image ? recipeAssetBase + post.image : '';
+                    const imageHtml = imageUrl
+                        ? '<div class="plates-post-image"><img src="' + imageUrl + '" alt="' + escapeHtml(post.recipe_title) + '" onerror="this.parentElement.style.display=\'none\'"></div>'
+                        : '';
+
+                    return '<div class="plates-post-card" data-category="' + category + '" data-recipe-id="' + post.recipe_id + '">' +
+                        '<div class="plates-post-header">' +
+                        '<div class="plates-post-avatar">' + initials + '</div>' +
+                        '<div class="plates-post-author">' +
+                        '<h4>' + escapeHtml(author) + '</h4>' +
+                        '<span class="date">' + date + '</span>' +
+                        '</div></div>' +
+                        imageHtml +
+                        '<h3>' + escapeHtml(post.recipe_title || 'Untitled Recipe') + '</h3>' +
+                        '<p><strong>Ingredients:</strong> ' + escapeHtml(post.ingredients || 'N/A') + '</p>' +
+                        '<p><strong>Instructions:</strong> ' + escapeHtml(post.instructions || 'N/A') + '</p>' +
+                        '<div class="plates-post-tags">' + tagsHtml + '</div>' +
+                        '<div class="plates-post-actions">' +
+                        '<button class="like-btn" data-recipe-id="' + post.recipe_id + '" style="cursor:pointer;">❤️ <span>' + likes + '</span> Likes</button>' +
+                        '<button class="comment-toggle-btn" data-recipe-id="' + post.recipe_id + '" style="cursor:pointer;">💬 <span>' + commentCount + '</span> Comments</button>' +
+                        '<button class="share-btn" data-recipe="' + escapeHtml(post.recipe_title || '') + '" style="cursor:pointer;">📤 Share</button>' +
+                        '</div>' +
+                        '<div class="plates-post-comment-section" id="commentSection_' + post.recipe_id + '" style="display:none;">' +
+                        '<div class="plates-post-comments-list" id="commentsList_' + post.recipe_id + '"></div>' +
+                        '<div class="plates-post-comment-form">' +
+                        '<textarea id="commentInput_' + post.recipe_id + '" placeholder="Write a comment..." rows="2" style="width:100%;padding:8px;border-radius:8px;border:1px solid #ddd;resize:vertical;font-family:inherit;"></textarea>' +
+                        '<button class="comment-submit-btn" data-recipe-id="' + post.recipe_id + '" style="margin-top:8px;padding:8px 20px;border-radius:20px;background:#2d6a2e;color:#ffffff;border:none;font-weight:600;cursor:pointer;">Post Comment</button>' +
+                        '</div></div>' +
+                        '</div>';
+                }).join('');
+
+                // Re-attach like handlers
+                document.querySelectorAll('.like-btn[data-recipe-id]').forEach(btn => {
+                    btn.addEventListener('click', function () {
+                        const recipeId = this.getAttribute('data-recipe-id');
+                        const countSpan = this.querySelector('span');
+                        const self = this;
+
+                        const user = JSON.parse(localStorage.getItem('foodfusion_current_user') || 'null');
+                        if (!user || !user.id) {
+                            if (typeof showToast === 'function') showToast('Please log in to like recipes.', 'error');
+                            return;
+                        }
+
+                        fetch(communityApiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ action: 'like', recipe_id: parseInt(recipeId), user_id: user.id })
+                        })
+                            .then(r => r.json())
+                            .then(result => {
+                                if (result.success) {
+                                    countSpan.textContent = result.like_count;
+                                    self.style.color = '#e74c3c';
+                                    if (typeof showToast === 'function') showToast('Liked!', 'success');
+                                } else {
+                                    if (typeof showToast === 'function') showToast(result.message || 'Could not like.', 'error');
+                                    else alert(result.message || 'Could not like.');
+                                }
+                            })
+                            .catch(() => {
+                                if (typeof showToast === 'function') showToast('Server error.', 'error');
+                            });
+                    });
+                });
+
+                // Re-attach comment toggle handlers
+                document.querySelectorAll('.comment-toggle-btn').forEach(btn => {
+                    btn.addEventListener('click', function () {
+                        const recipeId = this.getAttribute('data-recipe-id');
+                        const section = document.getElementById('commentSection_' + recipeId);
+                        if (section) {
+                            const isVisible = section.style.display !== 'none';
+                            section.style.display = isVisible ? 'none' : 'block';
+                            // Load comments when opening
+                            if (!isVisible) {
+                                loadComments(recipeId);
+                            }
+                        }
+                    });
+                });
+
+                // Re-attach comment submit handlers
+                document.querySelectorAll('.comment-submit-btn').forEach(btn => {
+                    btn.addEventListener('click', function () {
+                        const recipeId = this.getAttribute('data-recipe-id');
+                        const input = document.getElementById('commentInput_' + recipeId);
+                        const commentText = input ? input.value.trim() : '';
+
+                        if (!commentText) {
+                            if (typeof showToast === 'function') showToast('Please write a comment.', 'error');
+                            return;
+                        }
+
+                        const user = JSON.parse(localStorage.getItem('foodfusion_current_user') || 'null');
+                        if (!user || !user.id) {
+                            if (typeof showToast === 'function') showToast('Please log in to comment.', 'error');
+                            return;
+                        }
+                        const payload = { action: 'comment', recipe_id: parseInt(recipeId), comment: commentText, user_id: user.id };
+
+                        fetch(communityApiUrl, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        })
+                            .then(r => r.json())
+                            .then(result => {
+                                if (result.success) {
+                                    input.value = '';
+                                    // Update comment count
+                                    const toggleBtn = document.querySelector('.comment-toggle-btn[data-recipe-id="' + recipeId + '"]');
+                                    if (toggleBtn) {
+                                        const span = toggleBtn.querySelector('span');
+                                        if (span) span.textContent = result.comment_count;
+                                    }
+                                    // Re-render comments
+                                    renderComments(recipeId, result.comments);
+                                    if (typeof showToast === 'function') showToast('Comment posted!', 'success');
+                                } else {
+                                    if (typeof showToast === 'function') showToast(result.message || 'Failed to post comment.', 'error');
+                                    else alert(result.message || 'Failed to post comment.');
+                                }
+                            })
+                            .catch(() => {
+                                if (typeof showToast === 'function') showToast('Server error.', 'error');
+                            });
+                    });
+                });
+
+                // Re-attach share handlers
+                document.querySelectorAll('.share-btn').forEach(btn => {
+                    btn.addEventListener('click', function () {
+                        const name = this.getAttribute('data-recipe');
+                        const url = window.location.origin + window.location.pathname;
+                        if (navigator.clipboard) {
+                            navigator.clipboard.writeText(url).then(() => {
+                                if (typeof showToast === 'function') showToast('Recipe link copied to clipboard!', 'success');
+                                else alert('Recipe link copied!');
+                            });
+                        } else {
+                            if (typeof showToast === 'function') showToast('Share: ' + name, 'success');
+                        }
+                    });
+                });
+            }
+
+            function loadComments(recipeId) {
+                fetch(communityApiUrl + '?action=comments&recipe_id=' + recipeId)
+                    .then(r => r.json())
+                    .then(result => {
+                        if (result.success) {
+                            renderComments(recipeId, result.comments);
+                        }
+                    })
+                    .catch(() => { });
+            }
+
+            function renderComments(recipeId, comments) {
+                const list = document.getElementById('commentsList_' + recipeId);
+                if (!list) return;
+
+                if (!comments || comments.length === 0) {
+                    list.innerHTML = '<p style="color:#999;font-size:0.85rem;padding:8px 0;">No comments yet.</p>';
+                    return;
+                }
+
+                list.innerHTML = comments.map(c => {
+                    const author = c.author_name || 'Anonymous';
+                    const date = new Date(c.comment_date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+                    return '<div class="plates-comment-item">' +
+                        '<div class="plates-comment-header">' +
+                        '<strong>' + escapeHtml(author) + '</strong>' +
+                        '<span class="plates-comment-date">' + date + '</span>' +
+                        '</div>' +
+                        '<p class="plates-comment-text">' + escapeHtml(c.comment) + '</p>' +
+                        '</div>';
+                }).join('');
+            }
+
+            // Fetch community posts
+            function loadPosts(category, search) {
+                let url = communityApiUrl + '?action=posts';
+                if (category && category !== 'all') url += '&category=' + encodeURIComponent(category);
+                if (search) url += '&search=' + encodeURIComponent(search);
+
+                fetch(url)
+                    .then(r => r.json())
+                    .then(result => {
+                        if (result.success) {
+                            renderPosts(result.posts);
+                        } else {
+                            postsContainer.innerHTML = '<p style="text-align:center;padding:40px;color:#e74c3c;">Failed to load posts.</p>';
+                        }
+                    })
+                    .catch(() => {
+                        postsContainer.innerHTML = '<p style="text-align:center;padding:40px;color:#e74c3c;">Unable to connect to server. Make sure the PHP server is running.</p>';
+                    });
+            }
+
+            // Initial load
+            loadPosts('', '');
+
+            // Search and filter
+            let searchTimeout;
+            if (searchInput) {
+                searchInput.addEventListener('input', function () {
+                    clearTimeout(searchTimeout);
+                    searchTimeout = setTimeout(() => {
+                        loadPosts(filterSelect ? filterSelect.value : 'all', searchInput.value.trim());
+                    }, 400);
+                });
+            }
+            if (filterSelect) {
+                filterSelect.addEventListener('change', function () {
+                    loadPosts(this.value, searchInput ? searchInput.value.trim() : '');
+                });
+            }
+
+            // Share form submission — uses FormData for file upload
+            if (shareForm) {
+                shareForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+
+                    const name = document.getElementById('shareName').value.trim();
+                    const recipeName = document.getElementById('shareRecipeName').value.trim();
+                    const category = document.getElementById('shareCategory').value;
+                    const ingredients = document.getElementById('shareIngredients').value.trim();
+                    const instructions = document.getElementById('shareInstructions').value.trim();
+
+                    // Validate required fields
+                    const missing = [];
+                    if (!name) missing.push('Your Name');
+                    if (!recipeName) missing.push('Recipe Name');
+                    if (!category) missing.push('Category');
+                    if (!ingredients) missing.push('Ingredients');
+                    if (!instructions) missing.push('Instructions');
+
+                    if (missing.length > 0) {
+                        const msg = 'Please fill in: ' + missing.join(', ');
+                        if (typeof showToast === 'function') showToast(msg, 'error');
+                        else alert(msg);
+                        return;
+                    }
+
+                    const user = JSON.parse(localStorage.getItem('foodfusion_current_user') || 'null');
+                    if (!user || !user.id) {
+                        if (typeof showToast === 'function') showToast('Please log in to share recipes.', 'error');
+                        return;
+                    }
+
+                    // Use FormData for file upload support
+                    const formData = new FormData();
+                    formData.append('action', 'share');
+                    formData.append('name', name);
+                    formData.append('recipeName', recipeName);
+                    formData.append('category', category);
+                    formData.append('ingredients', ingredients);
+                    formData.append('instructions', instructions);
+                    formData.append('user_id', user.id);
+                    const photoInput = document.getElementById('sharePhoto');
+                    if (photoInput && photoInput.files.length > 0) {
+                        formData.append('recipePhoto', photoInput.files[0]);
+                    }
+
+                    fetch(communityApiUrl, {
+                        method: 'POST',
+                        body: formData
+                    })
+                        .then(r => r.text())
+                        .then(text => {
+                            console.log('Server response:', text);
+                            try {
+                                const result = JSON.parse(text);
+                                if (result.success) {
+                                    if (typeof showToast === 'function') showToast('Recipe shared successfully!', 'success');
+                                    else alert('Recipe shared successfully!');
+                                    shareForm.reset();
+                                    loadPosts(filterSelect ? filterSelect.value : 'all', '');
+                                } else {
+                                    const msg = result.message || 'Failed to share recipe.';
+                                    if (typeof showToast === 'function') showToast(msg, 'error');
+                                    else alert(msg);
+                                }
+                            } catch (e) {
+                                console.error('Server returned non-JSON:', text);
+                                if (typeof showToast === 'function') showToast('Server error: ' + text.substring(0, 100), 'error');
+                                else alert('Server error. Check console for details.');
+                            }
+                        })
+                        .catch(err => {
+                            console.error('Fetch error:', err);
+                            if (typeof showToast === 'function') showToast('Network error. Please try again.', 'error');
+                            else alert('Network error. Please try again.');
+                        });
+                });
+            }
+        })();
+    </script>
+</body>
+
+</html>

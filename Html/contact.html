@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get in touch with FoodFusion. Send us your enquiries, recipe requests, or feedback.">
+    <title>Contact Us - FoodFusion</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="plates-nav" role="navigation" aria-label="Main navigation">
+        <div class="plates-nav-container">
+            <a href="../index.html" class="plates-logo" aria-label="FoodFusion Home">
+                <span class="plates-logo-icon">FOOD FUSION</span>
+            </a>
+            <div class="plates-nav-links">
+                <a href="../index.html">HOME</a>
+                <a href="recipes.html">RECIPE</a>
+                <a href="community.html">COMMUNITY</a>
+                <a href="about.html">ABOUT US</a>
+                <a href="resources.html">CULINARY</a>
+                <a href="educational.html">EDUCATIONAL</a>
+                <a href="contact.html">CONTACT US</a>
+            </div>
+            <div class="plates-nav-right">
+                <a href="login.html" class="plates-login-btn">Log In</a>
+                <a href="register.html" class="plates-join-btn">Join Us</a>
+            </div>
+            <button class="plates-hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HEADER ===== -->
+    <section class="plates-contact-section">
+        <div class="plates-contact-content">
+            <h1>Contact Us</h1>
+            <p>Have a question, recipe request, or feedback? We'd love to hear from you! Reach out and our team will get
+                back to you soon.</p>
+        </div>
+        <div class="plates-checkered-border"></div>
+    </section>
+
+    <!-- ===== CONTACT BODY ===== -->
+    <section class="plates-contact-body">
+        <div class="plates-contact-container">
+            <!-- Contact Info -->
+            <div>
+                <div class="plates-contact-info-card">
+                    <h3>Our Kitchen</h3>
+                    <p>123<br>Banyadala Street,<br>Tamwe, Yangon</p>
+                </div>
+                <div class="plates-contact-info-card">
+                    <h3>Email Us</h3>
+                    <p>General: info@foodfusion.com<br>Support: support@foodfusion.com<br>Partnerships:
+                        partner@foodfusion.com</p>
+                </div>
+                <div class="plates-contact-info-card">
+                    <h3>Call Us</h3>
+                    <p>Phone: +95 9 123 456 789<br>Hours: Mon-Fri, 9:00 AM - 6:00 PM</p>
+                </div>
+                <div class="plates-contact-info-card">
+                    <h3>Follow Us</h3>
+                    <div style="display:flex;gap:15px;margin-top:10px;">
+                        <a href="https://facebook.com" class="social-link" aria-label="Facebook" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-facebook-f" style="color: rgb(0, 0, 0);"></i></a>
+                        <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-square-instagram"
+                                style="color: rgb(0, 0, 0);"></i></a>
+                        <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-twitter" style="color: rgb(0, 0, 0);"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="plates-contact-form-container">
+                <h2>Send Us a Message</h2>
+                <form id="contactForm" novalidate>
+                    <div class="plates-form-group">
+                        <label for="contactName">Full Name *</label>
+                        <input type="text" id="contactName" name="name" required placeholder="Enter your full name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="contactEmail">Email Address *</label>
+                        <input type="email" id="contactEmail" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="contactSubject">Subject *</label>
+                        <select id="contactSubject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="General Enquiry">General Enquiry</option>
+                            <option value="Recipe Request">Recipe Request</option>
+                            <option value="Feedback">Feedback</option>
+                            <option value="Partnership">Partnership</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="contactMessage">Message *</label>
+                        <textarea id="contactMessage" name="message" required placeholder="Write your message here..."
+                            style="min-height:150px;"></textarea>
+                    </div>
+                    <button type="submit" class="plates-submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="plates-footer" role="contentinfo">
+        <div class="plates-footer-container">
+            <div class="plates-footer-grid">
+                <div class="plates-footer-brand">
+                    <span class="footer-logo">FOOD FUSION</span>
+                    <p>Fresh, sustainable meals delivered to your door. Made with love and the finest eco-friendly
+                        ingredients.</p>
+                    <div class="plates-social-links">
+                        <a href="https://facebook.com" class="social-link" aria-label="Facebook" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://instagram.com" class="social-link" aria-label="Instagram" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-square-instagram"></i></a>
+                        <a href="https://twitter.com" class="social-link" aria-label="Twitter" target="_blank"
+                            rel="noopener"><i class="fa-brands fa-square-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="plates-footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="community.html">Community</a></li>
+                        <li><a href="recipes.html">Recipes</a></li>
+                        <li><a href="educational.html">Educational</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="plates-footer-links">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fa-solid fa-house"></i> 123 Banyadala Street, Tamwe, Yangon </li>
+                        <li><i class="fa-solid fa-phone"></i> +95 9 123 456 789</li>
+                        <li><i class="fa-solid fa-envelope"></i> foodfusion@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="plates-footer-bottom">
+                <p>&copy; 2026 FOOD FUSION. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="terms-of-service.html">Terms of Service</a>
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== JOIN US MODAL ===== -->
+    <div class="join-modal-overlay" id="joinModal">
+        <div class="join-modal-content">
+            <button class="join-modal-close" id="joinModalClose">&times;</button>
+            <div class="plates-auth-container">
+                <h2>Join FoodFusion</h2>
+                <p class="subtitle">Create your account and start your culinary journey!</p>
+                <div class="error-message" id="joinError" role="alert"></div>
+                <div class="success-message" id="joinSuccess" role="status"></div>
+                <form id="joinForm">
+                    <div class="plates-form-group">
+                        <label for="joinFirstName">First Name</label>
+                        <input type="text" id="joinFirstName" placeholder="Enter your first name" required
+                            autocomplete="given-name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinLastName">Last Name</label>
+                        <input type="text" id="joinLastName" placeholder="Enter your last name" required
+                            autocomplete="family-name">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinEmail">Email Address</label>
+                        <input type="email" id="joinEmail" placeholder="Enter your email" required autocomplete="email">
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinPassword">Password</label>
+                        <input type="password" id="joinPassword" placeholder="Create a password (min. 6 characters)"
+                            required autocomplete="new-password">
+                        <div class="password-strength" style="margin-top:8px;">
+                            <div class="password-strength-bar"></div>
+                        </div>
+                    </div>
+                    <div class="plates-form-group">
+                        <label for="joinConfirmPassword">Confirm Password</label>
+                        <input type="password" id="joinConfirmPassword" placeholder="Confirm your password" required
+                            autocomplete="new-password">
+                    </div>
+                    <button type="submit" class="plates-submit-btn">Create Account</button>
+                </form>
+                <div class="auth-divider">or</div>
+                <p class="auth-footer">Already have an account? <a href="login.html">Log In</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Javascript/main.js"></script>
+</body>
+
+</html>
