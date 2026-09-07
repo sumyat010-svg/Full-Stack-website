@@ -165,6 +165,4 @@ Hero Slideshow: Dynamic image carousel with smooth transitions
 ## Author
 
 Su Myat Noe
-Student ID: 214366  
-Module: BEWD (Back-End Web Development)
 
